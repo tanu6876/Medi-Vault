@@ -1,0 +1,6 @@
+{
+  "name": "MediVault AI",
+  "description": "Your Health Journey. One Intelligent Record. Store, understand, and organize your medical records with AI-powered clinical intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
